@@ -294,3 +294,17 @@ header {
         opacity: 1;
     }
 }
+
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: red;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: orange;
+    border-radius: 3px;
+}

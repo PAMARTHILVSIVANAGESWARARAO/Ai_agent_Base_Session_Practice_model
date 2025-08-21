@@ -4,6 +4,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 from agent import chat_with_agent
 from models import get_all_tasks, delete_task, init_db, add_task, update_task
+import uvicorn
 
 app = FastAPI()
 init_db()
@@ -73,3 +74,8 @@ async def update_task_endpoint(task_id: int, task: Todo):
     except Exception as e:
         print(f"Error in update_task_endpoint: {str(e)}")
         raise HTTPException(status_code=500, detail="Internal server error")
+
+
+if __name__ == "__main__":
+    # print("localhost:8000/static/index.html")
+    uvicorn.run("main:app", host="127.0.0.1", port=8000, reload=True)

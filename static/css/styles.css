@@ -283,3 +283,17 @@
     text-align: right;
     margin-top: 0.25rem;
 }
+
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: blue;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: skyblueQ;
+    border-radius: 3px;
+}
