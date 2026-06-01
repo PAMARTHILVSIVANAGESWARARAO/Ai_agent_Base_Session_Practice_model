@@ -117,8 +117,4 @@ The AI agent can understand natural language requests like:
 ![6](outputs/6.png)
 ![7](outputs/7.png)
 ![8](outputs/8.png)
-![9](outputs/9.png)'
-![10](outputs/10.png)
-![11](outputs/11.png)
-
-### All Credits go to [Ganesh](https://github.com/mc095) for all the codes.
+![9](outputs/9.png).
